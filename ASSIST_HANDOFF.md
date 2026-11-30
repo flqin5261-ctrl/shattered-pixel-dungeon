@@ -18,9 +18,8 @@
 | 用户问历史、否决方案 | [DECISIONS.md](docs/assist/DECISIONS.md)、[RELEASE_NOTES_RECENT.md](docs/assist/RELEASE_NOTES_RECENT.md)，按需查历史 |
 
 ## 当前重点
-最新 CI 验证版 1.0.6；用户最后报告的卡死发生在 1.0.5，1.0.6 真机结果尚未确认。
-先处理真实反馈，不要把 CI 通过当成真机修复成功。详细复测见 BUG-001。
-版本信息以 PROJECT_STATE.json 和真实 GitHub 记录为准，不在此重复维护。
+最新版本、真实发布分支、CI 和真机状态统一见 PROJECT_STATE.json；当前待办及复测见 OPEN_ISSUES.md。
+先处理真实反馈，不要把 CI 通过当成真机修复成功。版本信息不在此重复维护。
 
 ## 历史与更新
 旧文档已完整保留在 [历史快照](https://github.com/flqin5261-ctrl/shattered-pixel-dungeon/tree/3a96f79d5ecc598dc24ba799f3cb3786bec7f30f/docs/assist) 和 [原交接总说明](https://github.com/flqin5261-ctrl/shattered-pixel-dungeon/blob/3a96f79d5ecc598dc24ba799f3cb3786bec7f30f/ASSIST_HANDOFF.md)；旧文档中“当前版本”等措辞仅代表当时，不是现在。
