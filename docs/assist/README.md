@@ -1,15 +1,12 @@
-# Assist 项目文档索引
+# Assist 项目知识库
 
-新的 ChatGPT / Codex / 维护者请按顺序阅读：
+固定分支：`assist-memory`。首先阅读 [快速接手](../../ASSIST_HANDOFF.md) 和 [当前状态](PROJECT_STATE.json)，其余按任务选择。
+- [长期要求](USER_REQUIREMENTS.md)
+- [模块导航](MODULE_MAP.md)
+- [决策及禁止重复踩坑](DECISIONS.md)
+- [未解决问题与真机回归](OPEN_ISSUES.md)
+- [近期版本记录](RELEASE_NOTES_RECENT.md)
+- [更新与证据规则](MEMORY_PROTOCOL.md)
+- [新对话一句话](NEW_CHAT_PROMPT.md)
 
-1. [项目交接总说明](../../ASSIST_HANDOFF.md)
-2. [机器可读当前状态](PROJECT_STATE.json)
-3. [逐版本详细变更史](CHANGELOG_DETAILED.md)
-4. [Infinite World 架构与不可破坏约束](ARCHITECTURE_AND_INVARIANTS.md)
-5. [Bug 历史、失败方案与修复记录](BUG_HISTORY_AND_FIXES.md)
-6. [Roadmap 与回归测试清单](ROADMAP_AND_TEST_CHECKLIST.md)
-7. [新对话可直接粘贴的接手提示词](NEW_CHAT_PROMPT.md)
-
-这些文件不是普通玩家 changelog，而是项目维护上下文。
-
-从 0.4.2 起，每次新版本都应同步更新这里的状态，避免换对话后重新推断历史。
+历史参考（内容保留，版本表和“当前”字样可能已过时）：[详细变更史](CHANGELOG_DETAILED.md)、[架构](ARCHITECTURE_AND_INVARIANTS.md)、[Bug 历史](BUG_HISTORY_AND_FIXES.md)、[旧测试清单](ROADMAP_AND_TEST_CHECKLIST.md)、[原始完整交接](https://github.com/flqin5261-ctrl/shattered-pixel-dungeon/blob/3a96f79d5ecc598dc24ba799f3cb3786bec7f30f/ASSIST_HANDOFF.md)、[旧状态 JSON](https://github.com/flqin5261-ctrl/shattered-pixel-dungeon/blob/3a96f79d5ecc598dc24ba799f3cb3786bec7f30f/docs/assist/PROJECT_STATE.json)。
